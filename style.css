@@ -1,0 +1,144 @@
+
+
+    :root {
+  --mainColor: rgba(214, 46, 51, 0.6);;
+}
+
+
+
+.home {
+    background-image: url(events-heavenly-header.jpg);
+    width: 100%;
+    height: 70vh;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 100% 100%;
+    color: white;
+    overflow: hidden;
+}
+.layoutRed
+{
+    width: 100%;
+    height: 100%;
+    background-color:var(--mainColor);
+    
+}
+.layoutRed2
+{
+    height: 100%;
+    background-color:var(--mainColor);
+
+}
+.layoutRed h1
+{
+    font-size: 60px;
+}
+#navIcon,#closeNav,.navMenu h3,.signer
+{
+    cursor: pointer;
+}
+#nav
+{
+  width: 0%;
+  height: 100vh;
+  background-color: rgb(27, 27, 27);  
+  overflow: hidden;
+}
+.navMenu h3{
+    color: white;
+    transition: 0.3s;
+}
+.mainText
+{
+    transform: translate(-20%,0);
+}
+#nav i:hover{
+color:var(--mainColor);
+
+}
+.navMenu h3:hover
+{
+color:var(--mainColor);
+}
+.signer
+{
+background-color: var(--mainColor);
+color: white;
+}
+.signText
+{
+background-color: #ccc;
+overflow: hidden;
+display: none;
+}
+.countBacGround{
+    background-image: url(invitation-2508607__340.jpg);
+    background-position:  center center;
+    background-size: 100% 100%;
+    height: 35vh;
+    overflow: hidden;
+}
+.fixedSquar
+{
+    width: 300px;
+    height: 150px;
+    border: 1px solid rgb(255, 255, 255);
+}
+/* .contactUs h4
+{
+    text-transform: uppercase;
+} */
+
+.contactUs p
+{
+    color: #777;
+}
+.contactUs p i{
+    font-size: 20px;
+    margin-right: 10px;
+}
+.iconBorder
+{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #777;
+    color: #777;
+    cursor: pointer;
+}
+.iconBorder:hover
+{
+    background-color: rgb(209, 39, 45);;
+    color: #ffffff;
+
+}
+.parMainText
+{
+    width: 100%;
+}
+ @media (max-width: 1199.98px) {
+     
+
+
+     /* ........md...... */
+    
+ }
+ @media (max-width: 991.98px) {
+
+.layoutRed h1 {
+    font-size: 60px;
+}
+
+ }
+ /* ..............sm............. */
+ @media (max-width: 767.98px) {
+    .layoutRed h1 {
+    font-size: 20px;
+}
+.parMainText
+{
+    width: 60% !important;
+}
+.countBacGround {
+    height: 80vh;
+ }
+ }
